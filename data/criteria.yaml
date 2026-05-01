@@ -1,0 +1,54 @@
+# Job Search Criteria
+# Edit these values to personalize your job search
+
+target_roles:
+  - software engineer
+  - software developer
+  - data analyst
+  - business analyst
+  - sales representative
+  - account executive
+  - project coordinator
+  - operations analyst
+  - product analyst
+  - junior developer
+  - associate analyst
+
+experience_level:
+  - entry-level
+  - junior
+  - associate
+  - new grad
+  - 0-2 years
+  - 1-2 years
+
+min_salary: 45000   # Annual, in USD
+
+preferred_locations:
+  - remote
+  - hybrid
+
+avoid_keywords:
+  - senior
+  - lead
+  - principal
+  - director
+  - "10+ years"
+  - "7+ years"
+  - "5+ years"
+  - "8+ years"
+
+preferred_industries:
+  - tech
+  - software
+  - finance
+  - consulting
+  - retail
+  - healthcare
+  - e-commerce
+  - startups
+
+notes: >
+  Open to relocation for the right opportunity.
+  Prefer companies with strong mentorship programs and growth potential.
+  Ideally want a role that blends technical and business skills.
